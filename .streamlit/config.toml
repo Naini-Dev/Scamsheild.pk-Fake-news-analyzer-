@@ -1,0 +1,21 @@
+[theme]
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+headingFontSizes = ["1.65rem", "1.28rem", "1.05rem", "0.95rem", "0.88rem", "0.82rem"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.55rem"
+metricValueFontWeight = 600
+
+[theme.light]
+primaryColor = "#0F5132"
+backgroundColor = "#F7F8F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#111827"
+borderColor = "#E5E7EB"
+
+[theme.dark]
+primaryColor = "#157347"
+backgroundColor = "#0B0F0D"
+secondaryBackgroundColor = "#131916"
+textColor = "#F3F4F6"
+borderColor = "#232D28"

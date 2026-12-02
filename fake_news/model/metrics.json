@@ -1,0 +1,138 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "positive_label": "FAKE",
+  "labels": [
+    "REAL",
+    "FAKE"
+  ],
+  "confusion_matrix": [
+    [
+      16,
+      0
+    ],
+    [
+      0,
+      16
+    ]
+  ],
+  "counts": {
+    "tp": 16,
+    "tn": 16,
+    "fp": 0,
+    "fn": 0
+  },
+  "test_samples": 32,
+  "trained_at": "2026-12-01 12:33:11",
+  "dataset_total_samples": 160,
+  "train_samples": 128,
+  "vocabulary_size": 5000,
+  "class_distribution": {
+    "REAL": 80,
+    "FAKE": 80
+  },
+  "top_indicators": {
+    "fake_indicators": [
+      {
+        "term": "tonight",
+        "weight": 0.9829
+      },
+      {
+        "term": "all",
+        "weight": 0.9477
+      },
+      {
+        "term": "secret",
+        "weight": 0.9361
+      },
+      {
+        "term": "every",
+        "weight": 0.7619
+      },
+      {
+        "term": "before",
+        "weight": 0.6349
+      },
+      {
+        "term": "hidden",
+        "weight": 0.6238
+      },
+      {
+        "term": "starting",
+        "weight": 0.5997
+      },
+      {
+        "term": "midnight",
+        "weight": 0.5879
+      },
+      {
+        "term": "breaking",
+        "weight": 0.5798
+      },
+      {
+        "term": "free",
+        "weight": 0.5781
+      },
+      {
+        "term": "inside",
+        "weight": 0.5616
+      },
+      {
+        "term": "night",
+        "weight": 0.5497
+      }
+    ],
+    "real_indicators": [
+      {
+        "term": "department",
+        "weight": 0.3963
+      },
+      {
+        "term": "across",
+        "weight": 0.3941
+      },
+      {
+        "term": "safety",
+        "weight": 0.3773
+      },
+      {
+        "term": "authority",
+        "weight": 0.3761
+      },
+      {
+        "term": "supply",
+        "weight": 0.3585
+      },
+      {
+        "term": "can",
+        "weight": 0.3569
+      },
+      {
+        "term": "automated",
+        "weight": 0.3513
+      },
+      {
+        "term": "ministry",
+        "weight": 0.3483
+      },
+      {
+        "term": "provincial",
+        "weight": 0.3428
+      },
+      {
+        "term": "prior",
+        "weight": 0.3361
+      },
+      {
+        "term": "solar",
+        "weight": 0.3351
+      },
+      {
+        "term": "standards",
+        "weight": 0.3328
+      }
+    ]
+  }
+}
