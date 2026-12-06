@@ -26,3 +26,51 @@ artifacts in `fake_news/model/`.
 Predictions are awareness-support estimates, not independent fact checks or
 proof that news is true or false. Verify important claims through trusted
 organizations and official sources.
+
+<!-- ========================================= -->
+<!--       NAINI-DEV | RETRO TV README         -->
+<!-- ========================================= -->
+
+<div align="center">
+
+<!-- RETRO TV -->
+<img width="100%" src="https://www.gitskins.com/api/section/tv-set?username=naini-dev&mode=dark" />
+
+<!-- ABOUT CHANNEL -->
+<img width="100%" src="https://www.gitskins.com/api/section/tv-about?username=naini-dev&mode=dark" />
+
+<!-- PROJECTS CHANNEL -->
+<img width="100%" src="https://www.gitskins.com/api/section/tv-list?username=naini-dev&mode=dark" />
+
+</div>
+
+<p align="center">
+  <a href="https://github.com/Naini-Dev/Scamsheild.pk-Fake-news-analyzer-">ScamShield</a> ·
+  <a href="https://github.com/Naini-Dev/myboutique">My Boutique</a> ·
+  <a href="https://github.com/Naini-Dev/contact-form1">Contact Form</a> ·
+  <a href="https://github.com/Naini-Dev/contact-us-page">Contact Us</a> ·
+  <a href="https://github.com/Naini-Dev/functionalweb">Functional Web</a> ·
+  <a href="https://github.com/Naini-Dev/weatherapp">Weather App</a>
+</p>
+
+<div align="center">
+
+<!-- TECH STACK CHANNEL -->
+<img width="100%" src="https://www.gitskins.com/api/section/tv-stack?username=naini-dev&mode=dark" />
+
+<!-- CONTRIBUTIONS CHANNEL -->
+<img width="100%" src="https://www.gitskins.com/api/section/tv-log?username=naini-dev&mode=dark" />
+
+<br/>
+
+### 📡 CONNECT WITH ME
+
+<a href="https://github.com/naini-dev">
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>📺 RETRO TV • BUILT WITH CODE & CREATIVITY • EST. 2026</sub>
+
+</div>
