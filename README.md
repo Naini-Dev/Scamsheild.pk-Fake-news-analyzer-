@@ -222,3 +222,49 @@ organizations and official sources.
 
 
 </div>
+
+<div align="center">
+
+<img src="./retro-tv.svg" width="100%" alt="Naini Retro TV"/>
+
+# 📺 WELCOME TO MY DIGITAL WORLD
+
+**Computer Science Student | MERN Stack Developer | AI & Robotics Enthusiast**
+
+Building practical projects and exploring smarter development workflows.
+
+---
+
+### 🕹️ MY PROJECTS
+
+| Project | Description |
+|---|---|
+| [ScamShield.pk](https://github.com/Naini-Dev/Scamsheild.pk-Fake-news-analyzer-) | Fake News Analyzer |
+| [My Boutique](https://github.com/Naini-Dev/myboutique) | Boutique Website |
+| [Weather App](https://github.com/Naini-Dev/weatherapp) | Weather Application |
+| [Functional Web](https://github.com/Naini-Dev/functionalweb) | Web Development |
+
+### 💻 TECH STACK
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+### 📡 GITHUB ACTIVITY
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=naini-dev&show_icons=true&theme=merko&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=naini-dev&theme=merko&hide_border=true)
+
+### 🌐 FIND ME
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/naini-dev)
+
+---
+
+*📺 RETRO VISION • EST. 2026 • MADE WITH CODE & CREATIVITY*
+
+</div>
+
